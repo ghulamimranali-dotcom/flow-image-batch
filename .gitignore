@@ -1,0 +1,19 @@
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+build_*/
+dist_*/
+*.spec
+
+# Personal project inputs and generated media
+images output/
+edit_plan.csv
+*.mp4
+*.wav
+*.mp3
+
+# Local logs and editor files
+*.log
+.vscode/
+.idea/
+
